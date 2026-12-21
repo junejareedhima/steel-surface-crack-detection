@@ -1,0 +1,7 @@
+tensorflow>=2.16,<2.21
+streamlit>=1.41,<2
+numpy>=1.26
+pandas>=2.1
+opencv-python-headless>=4.9
+Pillow>=10
+matplotlib>=3.8
